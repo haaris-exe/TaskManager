@@ -1,0 +1,88 @@
+.task-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+}
+
+.task-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.task-card__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.badge--pending { background: #fef3e2; color: #d68910; border: 1px solid #f0a500; }
+.badge--progress { background: #eaf4fb; color: #2471a3; border: 1px solid #5dade2; }
+.badge--completed { background: #eafaf1; color: #1e8449; border: 1px solid #58d68d; }
+
+.task-card__desc {
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+.task-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.task-card__due {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.task-card__due--overdue {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.task-card__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn {
+  padding: 0.3rem 0.75rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btn--edit {
+  background: white;
+  border-color: #3498db;
+  color: #3498db;
+}
+
+.btn--edit:hover { background: #eaf4fb; }
+
+.btn--delete {
+  background: white;
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+.btn--delete:hover { background: #fdf2f1; }

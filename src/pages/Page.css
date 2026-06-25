@@ -1,0 +1,97 @@
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page__heading {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 1.25rem;
+}
+
+.page__empty {
+  color: #888;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+/* Toolbar */
+.page__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.toolbar-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #555;
+  margin-right: 0.35rem;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+  color: #555;
+}
+
+.filter-btn:hover { border-color: #3498db; color: #3498db; }
+
+.filter-btn--active {
+  background: #2c3e50;
+  border-color: #2c3e50;
+  color: white;
+}
+
+.sort-select {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.82rem;
+  outline: none;
+  background: white;
+  color: #555;
+}
+
+.sort-select:focus { border-color: #3498db; }
+
+.btn-add {
+  margin-left: auto;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-add:hover { background: #1a252f; }
+
+/* Grid */
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .task-grid { grid-template-columns: 1fr; }
+  .page__toolbar { flex-direction: column; align-items: flex-start; }
+  .btn-add { margin-left: 0; }
+}

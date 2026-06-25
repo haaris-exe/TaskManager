@@ -1,0 +1,83 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f6fa;
+}
+
+.app-header {
+  background: #2c3e50;
+  color: white;
+  padding: 1.25rem 2rem 0;
+}
+
+.app-header__brand h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Summary bar */
+.summary-bar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.summary-card {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  min-width: 80px;
+  text-align: center;
+}
+
+.summary-card--pending { border-color: #e67e22; }
+.summary-card--progress { border-color: #3498db; }
+.summary-card--completed { border-color: #27ae60; }
+
+.summary-card__num {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.summary-card__label {
+  display: block;
+  font-size: 0.72rem;
+  opacity: 0.75;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+/* Nav */
+.app-nav {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.app-nav__link {
+  display: inline-block;
+  padding: 0.55rem 1.25rem;
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-bottom: 2px solid transparent;
+}
+
+.app-nav__link:hover {
+  color: white;
+}
+
+.app-nav__link--active {
+  color: white;
+  border-bottom-color: #3498db;
+}
+
+.app-main {
+  flex: 1;
+  padding: 2rem;
+}
